@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>FC Online – Pack Opening & Nâng Cấp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Bebas+Neue&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/main.css"/>
+<style>
+/* Extra inline for screen transitions */
+.screen { transition: opacity 0.35s ease; }
+#pack-screen,#reveal-screen,#upgrade-screen { padding-bottom: 44px; }
+</style>
+</head>
+<body>
+
+<!-- ══════════════ PACK OPENING SCREEN ══════════════ -->
+<div id="pack-screen" class="screen"></div>
+
+<!-- ══════════════ REVEAL SCREEN ══════════════ -->
+<div id="reveal-screen" class="screen"></div>
+
+<!-- ══════════════ UPGRADE SCREEN ══════════════ -->
+<div id="upgrade-screen" class="screen"></div>
+
+<!-- ══════════════ BOTTOM NAV ══════════════ -->
+<nav class="game-nav">
+  <div class="nav-tab active" data-screen="pack">
+    <span class="nav-icon">📦</span>
+    <span>Mở Gói</span>
+  </div>
+  <div class="nav-tab" data-screen="upgrade">
+    <span class="nav-icon">⬆️</span>
+    <span>Nâng Cấp</span>
+  </div>
+  <div class="nav-tab" data-screen="pack">
+    <span class="nav-icon">🏆</span>
+    <span>Thành Tích</span>
+  </div>
+  <div class="nav-tab" data-screen="pack">
+    <span class="nav-icon">⚙️</span>
+    <span>Cài Đặt</span>
+  </div>
+</nav>
+
+<!-- ══════════════ TOAST ══════════════ -->
+<div id="toast"></div>
+
+<!-- ══════════════ SCRIPTS ══════════════ -->
+<script src="js/state.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/packOpening.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/reveal.js"></script>
+<script src="js/upgrade.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
